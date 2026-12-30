@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:53b72295-ccb8-4a2a-921c-bbf6f3ee14ae",
+  "serialNumber": "urn:uuid:08bea019-5972-40b8-a998-f865e0bd06fc",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-10-18T04:18:50Z",
+    "timestamp": "2026-12-27T05:30:12Z",
     "lifecycles": [
       {
         "phase": "build"
@@ -15,7 +15,7 @@
       "components": [
         {
           "name": "sbom4python",
-          "version": "0.12.6",
+          "version": "0.12.7",
           "type": "application"
         }
       ]
@@ -24,9 +24,6 @@
       "type": "application",
       "bom-ref": "CDXRef-DOCUMENT",
       "name": "Python-bids-analyser"
-    },
-    "distributionConstraints": {
-      "tlp": "CLEAR"
     }
   },
   "components": [
@@ -37,21 +34,21 @@
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "1d5072be1578e74b04f9c03f8352f96cc7645858"
+          "content": "1c035adc54d1f7a9551700f3844c20f3e841f7f0"
         },
         {
           "alg": "SHA-256",
-          "content": "a668d894ed31c2151b418c276fdb643ea8392a64808e12bb6f6403e00c06ec8b"
+          "content": "9eb38c39ac8661c3c3be2f53177ad89f0a42b0a3f17737bea978b3527858bef1"
         },
         {
           "alg": "SHA-512",
-          "content": "8c3a489aacdb5e64e7cc613cd92cd5925c83b1dfdf0d0244b623def02473d5c32a9434de75ca4d900da1a1e2b0fe9a1dea76172bc510bb33dc24f66ad42ac3dd"
+          "content": "4d8a445f3c9e87260b2316f76e72f005f2c071e19b8673731a31f729b78f1cb7c2245eb88aaa2c503ae14ef9fa115b5fa428c61fd3899d93db741dcec6dc1f79"
         }
       ],
       "properties": [
         {
           "name": "Comment",
-          "value": "File location: /opt/hostedtoolcache/Python/3.11.17/x64/lib/python3.11/site-packages/charset_normalizer/cd.cpython-311-x86_64-linux-gnu.so"
+          "value": "File location: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/charset_normalizer/cd.cpython-311-x86_64-linux-gnu.so"
         }
       ]
     },
@@ -62,21 +59,21 @@
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "9cc4cc56e9696e3aae3fe1af7689bc19a3f63c22"
+          "content": "b6254fb0bf0591c8e7eae2943dbef3a7a97be2f7"
         },
         {
           "alg": "SHA-256",
-          "content": "c8beee3f6bbd27f7952c2875bd177d1c2e392178e8ee0d7feecdbd904b315ab3"
+          "content": "5d9ebd7ccc3f0108782ed75cfcaac1957599ac497dbac9e8fbecb1a1ba03d2c6"
         },
         {
           "alg": "SHA-512",
-          "content": "cbb56b5af659957bf00431fa8b689089fac1d60bd089b62e0f1d9417c88769835f3f5c0b7fceb832c982bea7c9292d790fd8feaa08bc74ce1c4081a55e03b548"
+          "content": "21257bd447b1852f405fb8a0bc5c263640e59faaf1842136dbdfee6c98f9560c5633fcea08ae6bf7b8f264853f81e4accca6f7ebd9b277bd215f69f5b2405764"
         }
       ],
       "properties": [
         {
           "name": "Comment",
-          "value": "File location: /opt/hostedtoolcache/Python/3.11.17/x64/lib/python3.11/site-packages/charset_normalizer/md.cpython-311-x86_64-linux-gnu.so"
+          "value": "File location: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/charset_normalizer/md.cpython-311-x86_64-linux-gnu.so"
         }
       ]
     },
@@ -87,21 +84,21 @@
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "878e812d3889520ec867b687caedc8c420b0a886"
+          "content": "e362db317e7ec6ee003c1dd8d8a6d82c0c6ad6b8"
         },
         {
           "alg": "SHA-256",
-          "content": "aa9bb0d7b261b8266ababd9e19f5bf2f505d9a84ba360ce16502297e8a033765"
+          "content": "0762e5aa4cb683f75723df5cbc886a69669561482d89cb34e59c8d06b2f87449"
         },
         {
           "alg": "SHA-512",
-          "content": "2273b891225b3957af00a40a6c0f76b9355c22b5dbd971b1eceecc9adad13264ff96cf2b7c54af6113d2fd2a9267f8fc771dd5c36d889c6ad0a86a116f731507"
+          "content": "5f57898837b690f07725d4942cbb7182c9b8c04973272944ce9fa55d60cd9890252b41c0aa1e5a40affb17f14193a78e942f5322b550a0ed9a84f17151d87aef"
         }
       ],
       "properties": [
         {
           "name": "Comment",
-          "value": "File location: /opt/hostedtoolcache/Python/3.11.17/x64/lib/python3.11/site-packages/yaml/_yaml.cpython-311-x86_64-linux-gnu.so"
+          "value": "File location: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yaml/_yaml.cpython-311-x86_64-linux-gnu.so"
         }
       ]
     },
@@ -126,32 +123,82 @@
       "properties": [
         {
           "name": "Comment",
-          "value": "File location: /opt/hostedtoolcache/Python/3.11.17/x64/lib/python3.11/site-packages/rpds/rpds.cpython-311-x86_64-linux-gnu.so"
+          "value": "File location: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/rpds/rpds.cpython-311-x86_64-linux-gnu.so"
         }
       ]
     },
     {
       "type": "file",
-      "bom-ref": "5-tantivy.cpython-311-x86_64-linux-gnu.so",
-      "name": "tantivy.cpython-311-x86_64-linux-gnu.so",
+      "bom-ref": "5-_rust.abi3.so",
+      "name": "_rust.abi3.so",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "843f8c07473446bf3948ad39c7b3918e95acf37f"
+          "content": "f2667a0721f133c1730143dccf32bb661a7256d1"
         },
         {
           "alg": "SHA-256",
-          "content": "f0e62199b0d36f3485e482800ccee526eb0dcdaf6bcf9cefb339bb2b560c99f3"
+          "content": "a4293d463889c7d16c69908e36d32a3ee2c983cfe76eb24ff207bdf9a1a3d424"
         },
         {
           "alg": "SHA-512",
-          "content": "9697ba8bea59a864bb25ae10ac303a60b47143762848753710244e6b2c63f0bdb7dd45b16d8b753e49a58c22adaefb433a1e03f7e283e8e456913bccf717774d"
+          "content": "8829ea5055c359937d2d1c89698862bc36d95d69ce886abaf4b097d1709b47d074128a1d3cdc53fa9d3c8712193927d2c1f19d9c4c049e0e038fc2e5afeaa6af"
         }
       ],
       "properties": [
         {
           "name": "Comment",
-          "value": "File location: /opt/hostedtoolcache/Python/3.11.17/x64/lib/python3.11/site-packages/tantivy/tantivy.cpython-311-x86_64-linux-gnu.so"
+          "value": "File location: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/cryptography/hazmat/bindings/_rust.abi3.so"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "6-_cffi_backend.cpython-311-x86_64-linux-gnu.so",
+      "name": "_cffi_backend.cpython-311-x86_64-linux-gnu.so",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "c3627671652d661856a1bee660faeb048b01924c"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "192828af4429c83d5cd92c40275ffd3c71459c3dc7a58e43cf4b5c346d78dc8e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "29ef5451ffd9c9a4d80487afc21e3b28c2669b8a0b791475b5b2190855872f7c87b743ef7c9377e57f5952352b75459a4fad2e4b129776efb4772fa795070b72"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Comment",
+          "value": "File location: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/_cffi_backend.cpython-311-x86_64-linux-gnu.so"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "7-tantivy.abi3.so",
+      "name": "tantivy.abi3.so",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "651823c143122c25f6c65f9f51bf4094d34fde78"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "50d2ac89c5b15977c81821e6b39dc4568486d829f24f49d0da99db5a38647a90"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "7d0a69d2511c0ae344138db5578cb5ff9a84846ae3770cda1a573d79c493542ba0740241987da5381fc11acbef5858b9368434020348e6b4913db672371e5098"
+        }
+      ],
+      "properties": [
+        {
+          "name": "Comment",
+          "value": "File location: /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/tantivy/tantivy.abi3.so"
         }
       ]
     },
@@ -170,17 +217,12 @@
       },
       "cpe": "cpe:2.3:a:anthony_harrison:bids-analyser:0.3.1:*:*:*:*:*:*:*",
       "description": "Analyser for ELF files",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "726ebd280a5b762acfb4e0f1f02be597b1ef56a6954b3ecf7177ac80ec829258"
-        }
-      ],
       "licenses": [
         {
           "license": {
             "id": "Apache-2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "name": "Apache License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -200,16 +242,12 @@
       "purl": "pkg:pypi/bids-analyser@0.3.1",
       "properties": [
         {
-          "name": "release_date",
-          "value": "2026-01-28T19:49:31Z"
-        },
-        {
           "name": "language",
           "value": "Python"
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
@@ -228,10 +266,14 @@
       },
       "cpe": "cpe:2.3:a:eli_bendersky:pyelftools:0.33:*:*:*:*:*:*:*",
       "description": "Library for analyzing ELF files and DWARF debugging information",
-      "hashes": [
+      "licenses": [
         {
-          "alg": "SHA-256",
-          "content": "f215ad5f47d3f1373a21496a6c9e0707c622840d0622f23ff7ce08678b020036"
+          "license": {
+            "id": "CC0-1.0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+            "name": "Creative Commons Zero v1.0 Universal",
+            "acknowledgement": "concluded"
+          }
         }
       ],
       "externalReferences": [
@@ -257,16 +299,12 @@
       "purl": "pkg:pypi/pyelftools@0.33",
       "properties": [
         {
-          "name": "release_date",
-          "value": "2026-05-29T12:56:20Z"
-        },
-        {
           "name": "language",
           "value": "Python"
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         },
         {
           "name": "License Comments",
@@ -289,12 +327,6 @@
       },
       "cpe": "cpe:2.3:a:nexb:typecode-libmagic-system-provided:33.0.0:*:*:*:*:*:*:*",
       "description": "A ScanCode path provider plugin to provide a system package provided libmagic binary and database.",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "736bdc1a734ac8ee850c2e73f004d0ffba7ab16ef4856f4ebdbb947f1f9c9820"
-        }
-      ],
       "externalReferences": [
         {
           "url": "https://github.com/aboutcode-org/scancode-plugins",
@@ -310,16 +342,12 @@
       "purl": "pkg:pypi/typecode-libmagic-system-provided@33.0.0",
       "properties": [
         {
-          "name": "release_date",
-          "value": "2024-10-31T19:42:26Z"
-        },
-        {
           "name": "language",
           "value": "Python"
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         },
         {
           "name": "License Comments",
@@ -331,28 +359,23 @@
       "type": "library",
       "bom-ref": "4-typecode",
       "name": "typecode",
-      "version": "30.2.0",
+      "version": "31.0.0",
       "supplier": {
-        "name": "nexB. Inc . and others",
+        "name": "nexB. Inc. and others",
         "contact": [
           {
             "email": "info@aboutcode.org"
           }
         ]
       },
-      "cpe": "cpe:2.3:a:nexb._inc._and_others:typecode:30.2.0:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:nexb._inc._and_others:typecode:31.0.0:*:*:*:*:*:*:*",
       "description": "Comprehensive filetype and mimetype detection using libmagic and Pygments.",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "5e59d65ea899b30926f66c32f43d811aa200e8ce1aa84f95b109cdabb4af2acd"
-        }
-      ],
       "licenses": [
         {
           "license": {
             "id": "Apache-2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "name": "Apache License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -364,24 +387,20 @@
           "comment": "Home page for project"
         },
         {
-          "url": "https://pypi.org/project/typecode/30.2.0/#files",
+          "url": "https://pypi.org/project/typecode/31.0.0/#files",
           "type": "distribution",
           "comment": "Download location for component"
         }
       ],
-      "purl": "pkg:pypi/typecode@30.2.0",
+      "purl": "pkg:pypi/typecode@31.0.0",
       "properties": [
-        {
-          "name": "release_date",
-          "value": "2026-03-23T15:12:02Z"
-        },
         {
           "name": "language",
           "value": "Python"
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
@@ -400,17 +419,12 @@
       },
       "cpe": "cpe:2.3:a:hynek_schlawack:attrs:26.1.0:*:*:*:*:*:*:*",
       "description": "Classes Without Boilerplate",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309"
-        }
-      ],
       "licenses": [
         {
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -445,103 +459,29 @@
       "purl": "pkg:pypi/attrs@26.1.0",
       "properties": [
         {
-          "name": "release_date",
-          "value": "2026-03-19T14:22:23Z"
-        },
-        {
           "name": "language",
           "value": "Python"
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "6-binaryornot",
-      "name": "binaryornot",
-      "version": "0.6.0",
-      "supplier": {
-        "name": "Audrey Roy Greenfeld",
-        "contact": [
-          {
-            "email": "aroy@alum.mit.edu"
-          }
-        ]
-      },
-      "cpe": "cpe:2.3:a:audrey_roy_greenfeld:binaryornot:0.6.0:*:*:*:*:*:*:*",
-      "description": "Ultra-lightweight pure Python package to check if a file is binary or text.",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "900adfd5e1b821255ba7e63139b0396b14c88b9286e74e03b6f51e0200331337"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "url": "https://opensource.org/license/mit/",
-            "acknowledgement": "concluded"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "url": "https://github.com/binaryornot/binaryornot",
-          "type": "website",
-          "comment": "Home page for project"
-        },
-        {
-          "url": "https://pypi.org/project/binaryornot/0.6.0/#files",
-          "type": "distribution",
-          "comment": "Download location for component"
-        },
-        {
-          "url": "https://github.com/binaryornot/binaryornot/issues",
-          "type": "issue-tracker"
-        },
-        {
-          "url": "https://github.com/binaryornot/binaryornot/releases",
-          "type": "log"
-        },
-        {
-          "url": "https://binaryornot.github.io/binaryornot/",
-          "type": "documentation"
-        }
-      ],
-      "purl": "pkg:pypi/binaryornot@0.6.0",
-      "properties": [
-        {
-          "name": "release_date",
-          "value": "2026-03-08T16:26:27Z"
-        },
-        {
-          "name": "language",
-          "value": "Python"
-        },
-        {
-          "name": "python_version",
-          "value": "3.11.17"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "7-commoncode",
+      "bom-ref": "6-commoncode",
       "name": "commoncode",
-      "version": "33.0.0",
+      "version": "33.0.1",
       "supplier": {
-        "name": "nexB. Inc . and",
+        "name": "nexB. Inc. and",
         "contact": [
           {
             "email": "info@aboutcode.org"
           }
         ]
       },
-      "cpe": "cpe:2.3:a:nexb._inc._and:commoncode:33.0.0:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:nexb._inc._and:commoncode:33.0.1:*:*:*:*:*:*:*",
       "description": "Set of common utilities, originally split from ScanCode",
       "externalReferences": [
         {
@@ -550,30 +490,26 @@
           "comment": "Home page for project"
         },
         {
-          "url": "https://pypi.org/project/commoncode/33.0.0/#files",
+          "url": "https://pypi.org/project/commoncode/33.0.1/#files",
           "type": "distribution",
           "comment": "Download location for component"
         }
       ],
-      "purl": "pkg:pypi/commoncode@33.0.0",
+      "purl": "pkg:pypi/commoncode@33.0.1",
       "properties": [
-        {
-          "name": "release_date",
-          "value": "2026-03-08T16:26:27Z"
-        },
         {
           "name": "language",
           "value": "Python"
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "8-beautifulsoup4",
+      "bom-ref": "7-beautifulsoup4",
       "name": "beautifulsoup4",
       "version": "4.15.0",
       "supplier": {
@@ -586,17 +522,12 @@
       },
       "cpe": "cpe:2.3:a:leonard_richardson:beautifulsoup4:4.15.0:*:*:*:*:*:*:*",
       "description": "Screen-scraping library",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9"
-        }
-      ],
       "licenses": [
         {
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -629,7 +560,7 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         },
         {
           "name": "License Comments",
@@ -639,9 +570,9 @@
     },
     {
       "type": "library",
-      "bom-ref": "9-soupsieve",
+      "bom-ref": "8-soupsieve",
       "name": "soupsieve",
-      "version": "3.0.3",
+      "version": "4.1.6",
       "supplier": {
         "name": "Isaac Muse",
         "contact": [
@@ -650,12 +581,12 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:isaac_muse:soupsieve:3.0.3:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:isaac_muse:soupsieve:4.1.6:*:*:*:*:*:*:*",
       "description": "A modern CSS selector implementation for Beautiful Soup.",
       "hashes": [
         {
-          "alg": "SHA-256",
-          "content": "fa30e3ba4809cb81ce1f3209f2fbe3e779fc445f0439bc147a0d7c4601743f21"
+          "alg": "SHA-1",
+          "content": "370702e8270afa36b5ea21850420272c301a78ce"
         }
       ],
       "licenses": [
@@ -663,6 +594,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -674,16 +606,16 @@
           "comment": "Home page for project"
         },
         {
-          "url": "https://pypi.org/project/soupsieve/3.0.3/#files",
+          "url": "https://pypi.org/project/soupsieve/4.1.6/#files",
           "type": "distribution",
           "comment": "Download location for component"
         }
       ],
-      "purl": "pkg:pypi/soupsieve@3.0.3",
+      "purl": "pkg:pypi/soupsieve@4.1.6",
       "properties": [
         {
           "name": "release_date",
-          "value": "2026-10-12T13:21:16Z"
+          "value": "2026-12-19T16:47:35Z"
         },
         {
           "name": "language",
@@ -691,13 +623,13 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "10-typing-extensions",
+      "bom-ref": "9-typing-extensions",
       "name": "typing-extensions",
       "version": "4.16.0",
       "supplier": {
@@ -710,17 +642,12 @@
       },
       "cpe": "cpe:2.3:a:guido_van_jukka_ukasz_michael:typing-extensions:4.16.0:*:*:*:*:*:*:*",
       "description": "Backported and Experimental Type Hints for Python 3.9+",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
-        }
-      ],
       "licenses": [
         {
           "license": {
             "id": "PSF-2.0",
             "url": "https://opensource.org/licenses/Python-2.0",
+            "name": "Python Software Foundation License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -769,20 +696,20 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "11-click",
+      "bom-ref": "10-click",
       "name": "click",
-      "version": "8.5.0",
+      "version": "8.5.1",
       "description": "Composable command line interface toolkit",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360"
+          "content": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37"
         }
       ],
       "licenses": [
@@ -790,13 +717,14 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
       ],
       "externalReferences": [
         {
-          "url": "https://pypi.org/project/click/8.5.0/#files",
+          "url": "https://pypi.org/project/click/8.5.1/#files",
           "type": "distribution",
           "comment": "Download location for component"
         },
@@ -821,11 +749,11 @@
           "type": "vcs"
         }
       ],
-      "purl": "pkg:pypi/click@8.5.0",
+      "purl": "pkg:pypi/click@8.5.1",
       "properties": [
         {
           "name": "release_date",
-          "value": "2026-08-26T13:33:12Z"
+          "value": "2026-11-06T17:36:59Z"
         },
         {
           "name": "language",
@@ -833,13 +761,13 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "12-requests",
+      "bom-ref": "11-requests",
       "name": "requests",
       "version": "2.34.2",
       "supplier": {
@@ -863,6 +791,7 @@
           "license": {
             "id": "Apache-2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "name": "Apache License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -894,29 +823,29 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "13-charset-normalizer",
+      "bom-ref": "12-charset-normalizer",
       "name": "charset-normalizer",
-      "version": "3.5.2",
+      "version": "3.5.3",
       "supplier": {
-        "name": "Ahmed R .",
+        "name": "Ahmed R.",
         "contact": [
           {
             "email": "tahri.ahmed@proton.me"
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ahmed_r.:charset-normalizer:3.5.2:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ahmed_r.:charset-normalizer:3.5.3:*:*:*:*:*:*:*",
       "description": "The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet.",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "195c26fb65950f8fce54e26349852b7bdd7c5f120aeefbcc440b8a20faaed4a3"
+          "content": "885f202d6e4e2298bea9802ffc6d8c7dc45394199a8dd9e1492f05fe32dce311"
         }
       ],
       "licenses": [
@@ -924,13 +853,14 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
       ],
       "externalReferences": [
         {
-          "url": "https://pypi.org/project/charset-normalizer/3.5.2/#files",
+          "url": "https://pypi.org/project/charset-normalizer/3.5.3/#files",
           "type": "distribution",
           "comment": "Download location for component"
         },
@@ -951,11 +881,11 @@
           "type": "issue-tracker"
         }
       ],
-      "purl": "pkg:pypi/charset-normalizer@3.5.2",
+      "purl": "pkg:pypi/charset-normalizer@3.5.3",
       "properties": [
         {
           "name": "release_date",
-          "value": "2026-09-30T04:34:42Z"
+          "value": "2026-11-23T02:43:14Z"
         },
         {
           "name": "language",
@@ -963,15 +893,15 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "14-idna",
+      "bom-ref": "13-idna",
       "name": "idna",
-      "version": "3.20",
+      "version": "3.22",
       "supplier": {
         "name": "Kim Davies",
         "contact": [
@@ -980,26 +910,21 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:kim_davies:idna:3.20:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:kim_davies:idna:3.22:*:*:*:*:*:*:*",
       "description": "Internationalized Domain Names in Applications (IDNA)",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"
-        }
-      ],
       "licenses": [
         {
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
       ],
       "externalReferences": [
         {
-          "url": "https://pypi.org/project/idna/3.20/#files",
+          "url": "https://pypi.org/project/idna/3.22/#files",
           "type": "distribution",
           "comment": "Download location for component"
         },
@@ -1016,11 +941,11 @@
           "type": "vcs"
         }
       ],
-      "purl": "pkg:pypi/idna@3.20",
+      "purl": "pkg:pypi/idna@3.22",
       "properties": [
         {
           "name": "release_date",
-          "value": "2026-09-17T14:11:03Z"
+          "value": "2026-12-10T23:00:31Z"
         },
         {
           "name": "language",
@@ -1028,15 +953,15 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "15-urllib3",
+      "bom-ref": "14-urllib3",
       "name": "urllib3",
-      "version": "2.8.0",
+      "version": "2.8.1",
       "supplier": {
         "name": "Andrey Petrov",
         "contact": [
@@ -1045,12 +970,12 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:andrey_petrov:urllib3:2.8.0:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:andrey_petrov:urllib3:2.8.1:*:*:*:*:*:*:*",
       "description": "HTTP library with thread-safe connection pooling, file post, and more.",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3"
+          "content": "12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435"
         }
       ],
       "licenses": [
@@ -1058,13 +983,14 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
       ],
       "externalReferences": [
         {
-          "url": "https://pypi.org/project/urllib3/2.8.0/#files",
+          "url": "https://pypi.org/project/urllib3/2.8.1/#files",
           "type": "distribution",
           "comment": "Download location for component"
         },
@@ -1089,11 +1015,11 @@
           "type": "other"
         }
       ],
-      "purl": "pkg:pypi/urllib3@2.8.0",
+      "purl": "pkg:pypi/urllib3@2.8.1",
       "properties": [
         {
           "name": "release_date",
-          "value": "2026-09-15T19:29:34Z"
+          "value": "2026-12-15T06:58:41Z"
         },
         {
           "name": "language",
@@ -1101,15 +1027,15 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "16-certifi",
+      "bom-ref": "15-certifi",
       "name": "certifi",
-      "version": "2026.7.22",
+      "version": "2026.11.20",
       "supplier": {
         "name": "Kenneth Reitz",
         "contact": [
@@ -1118,12 +1044,12 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:kenneth_reitz:certifi:2026.7.22:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:kenneth_reitz:certifi:2026.11.20:*:*:*:*:*:*:*",
       "description": "Python package for providing Mozilla's CA Bundle.",
       "hashes": [
         {
-          "alg": "SHA-256",
-          "content": "62f22742b58a1a33014a2b6b706588a8d7e2a88ae7bd1a6ebe8c992928483775"
+          "alg": "SHA-1",
+          "content": "bf6a4859116b0cba96673893e394298bbe529b1f"
         }
       ],
       "licenses": [
@@ -1131,6 +1057,7 @@
           "license": {
             "id": "MPL-2.0",
             "url": "https://www.mozilla.org/MPL/2.0/",
+            "name": "Mozilla Public License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -1142,7 +1069,7 @@
           "comment": "Home page for project"
         },
         {
-          "url": "https://pypi.org/project/certifi/2026.7.22/#files",
+          "url": "https://pypi.org/project/certifi/2026.11.20/#files",
           "type": "distribution",
           "comment": "Download location for component"
         },
@@ -1151,11 +1078,11 @@
           "type": "vcs"
         }
       ],
-      "purl": "pkg:pypi/certifi@2026.7.22",
+      "purl": "pkg:pypi/certifi@2026.11.20",
       "properties": [
         {
           "name": "release_date",
-          "value": "2026-07-22T03:35:11Z"
+          "value": "2026-11-20T23:37:48Z"
         },
         {
           "name": "language",
@@ -1163,17 +1090,17 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "17-saneyaml",
+      "bom-ref": "16-saneyaml",
       "name": "saneyaml",
       "version": "0.6.1",
       "supplier": {
-        "name": "nexB. Inc . and others",
+        "name": "nexB. Inc. and others",
         "contact": [
           {
             "email": "info@aboutcode.org"
@@ -1182,17 +1109,12 @@
       },
       "cpe": "cpe:2.3:a:nexb._inc._and_others:saneyaml:0.6.1:*:*:*:*:*:*:*",
       "description": "Read and write readable YAML safely preserving order and avoiding bad surprises with unwanted infered type conversions. This library is a PyYaml wrapper with sane behaviour to read and write readable YAML safely, typically when used for configuration.",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "60553363ac55433cef2bc1d6c5a1c9f6e2787e5f40e8c6fad5983eb701592c5b"
-        }
-      ],
       "licenses": [
         {
           "license": {
             "id": "Apache-2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "name": "Apache License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -1212,24 +1134,20 @@
       "purl": "pkg:pypi/saneyaml@0.6.1",
       "properties": [
         {
-          "name": "release_date",
-          "value": "2024-08-14T06:25:38Z"
-        },
-        {
           "name": "language",
           "value": "Python"
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "18-pyyaml",
+      "bom-ref": "17-pyyaml",
       "name": "pyyaml",
-      "version": "6.0.3",
+      "version": "6.0.5",
       "supplier": {
         "name": "Kirill Simonov",
         "contact": [
@@ -1238,12 +1156,12 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:kirill_simonov:pyyaml:6.0.3:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:kirill_simonov:pyyaml:6.0.5:*:*:*:*:*:*:*",
       "description": "YAML parser and emitter for Python",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "214ed4befebe12df36bcc8bc2b64b396ca31be9304b8f59e25c11cf94a4c033b"
+          "content": "7ee8c95b9882fd00cc32ef3bb61a1cce63d373f70ccc486b669ae2b97a87516e"
         }
       ],
       "licenses": [
@@ -1251,6 +1169,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -1287,11 +1206,11 @@
           "type": "vcs"
         }
       ],
-      "purl": "pkg:pypi/pyyaml@6.0.3",
+      "purl": "pkg:pypi/pyyaml@6.0.5",
       "properties": [
         {
           "name": "release_date",
-          "value": "2025-09-25T21:31:46Z"
+          "value": "2026-12-15T00:31:17Z"
         },
         {
           "name": "language",
@@ -1299,13 +1218,13 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "19-text-unidecode",
+      "bom-ref": "18-text-unidecode",
       "name": "text-unidecode",
       "version": "1.3",
       "supplier": {
@@ -1329,6 +1248,7 @@
           "license": {
             "id": "Artistic-1.0-Perl",
             "url": "http://dev.perl.org/licenses/artistic.html",
+            "name": "Artistic License 1.0 (Perl)",
             "acknowledgement": "concluded"
           }
         }
@@ -1357,7 +1277,7 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         },
         {
           "name": "License Comments",
@@ -1367,11 +1287,65 @@
     },
     {
       "type": "library",
+      "bom-ref": "19-pluggy",
+      "name": "pluggy",
+      "version": "1.6.0",
+      "supplier": {
+        "name": "Holger Krekel",
+        "contact": [
+          {
+            "email": "holger@merlinux.eu"
+          }
+        ]
+      },
+      "cpe": "cpe:2.3:a:holger_krekel:pluggy:1.6.0:*:*:*:*:*:*:*",
+      "description": "plugin and hook calling mechanisms for python",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e920276dd6813095e9377c0bc5566d94c932c33b27a3e3945d8389c374dd4746"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
+            "acknowledgement": "concluded"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "url": "https://pypi.org/project/pluggy/1.6.0/#files",
+          "type": "distribution",
+          "comment": "Download location for component"
+        }
+      ],
+      "purl": "pkg:pypi/pluggy@1.6.0",
+      "properties": [
+        {
+          "name": "release_date",
+          "value": "2025-05-15T12:30:06Z"
+        },
+        {
+          "name": "language",
+          "value": "Python"
+        },
+        {
+          "name": "python_version",
+          "value": "3.11.18"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "20-plugincode",
       "name": "plugincode",
       "version": "32.0.0",
       "supplier": {
-        "name": "nexB. Inc . and others",
+        "name": "nexB. Inc. and others",
         "contact": [
           {
             "email": "info@aboutcode.org"
@@ -1380,17 +1354,12 @@
       },
       "cpe": "cpe:2.3:a:nexb._inc._and_others:plugincode:32.0.0:*:*:*:*:*:*:*",
       "description": "plugincode is a library that provides plugin functionality for ScanCode toolkit.",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "344bb9943fcf4d6d05669c3c61efd4093fffa6a290fba7c5c11db15f2b51305e"
-        }
-      ],
       "licenses": [
         {
           "license": {
             "id": "Apache-2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "name": "Apache License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -1410,97 +1379,20 @@
       "purl": "pkg:pypi/plugincode@32.0.0",
       "properties": [
         {
-          "name": "release_date",
-          "value": "2023-05-02T19:13:58Z"
-        },
-        {
           "name": "language",
           "value": "Python"
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "21-pluggy",
-      "name": "pluggy",
-      "version": "1.7.0",
-      "supplier": {
-        "name": "Holger Krekel"
-      },
-      "cpe": "cpe:2.3:a:holger_krekel:pluggy:1.7.0:*:*:*:*:*:*:*",
-      "description": "plugin and hook calling mechanisms for python",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "url": "https://opensource.org/license/mit/",
-            "acknowledgement": "concluded"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "url": "https://github.com/pytest-dev/pluggy",
-          "type": "website",
-          "comment": "Home page for project"
-        },
-        {
-          "url": "https://pypi.org/project/pluggy/1.7.0/#files",
-          "type": "distribution",
-          "comment": "Download location for component"
-        },
-        {
-          "url": "https://pluggy.readthedocs.io/",
-          "type": "documentation"
-        },
-        {
-          "url": "https://pluggy.readthedocs.io/en/latest/changelog.html",
-          "type": "log"
-        },
-        {
-          "url": "https://github.com/pytest-dev/pluggy",
-          "type": "vcs"
-        },
-        {
-          "url": "https://github.com/pytest-dev/pluggy/issues",
-          "type": "issue-tracker"
-        },
-        {
-          "url": "https://tidelift.com/subscription/pkg/pypi-pluggy",
-          "type": "other"
-        }
-      ],
-      "purl": "pkg:pypi/pluggy@1.7.0",
-      "properties": [
-        {
-          "name": "release_date",
-          "value": "2026-10-15T09:50:56Z"
-        },
-        {
-          "name": "language",
-          "value": "Python"
-        },
-        {
-          "name": "python_version",
-          "value": "3.11.17"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "22-lib4sbom",
+      "bom-ref": "21-lib4sbom",
       "name": "lib4sbom",
-      "version": "0.10.4",
+      "version": "0.11.2",
       "supplier": {
         "name": "Anthony Harrison",
         "contact": [
@@ -1509,19 +1401,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:anthony_harrison:lib4sbom:0.10.4:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:anthony_harrison:lib4sbom:0.11.2:*:*:*:*:*:*:*",
       "description": "Software Bill of Material (SBOM) generator and consumer library",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "ba6652ac2d0ba767d48f912c762f41ab3843cf5817303082aaa2ee8a1952de04"
-        }
-      ],
       "licenses": [
         {
           "license": {
             "id": "Apache-2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "name": "Apache License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -1533,30 +1420,26 @@
           "comment": "Home page for project"
         },
         {
-          "url": "https://pypi.org/project/lib4sbom/0.10.4/#files",
+          "url": "https://pypi.org/project/lib4sbom/0.11.2/#files",
           "type": "distribution",
           "comment": "Download location for component"
         }
       ],
-      "purl": "pkg:pypi/lib4sbom@0.10.4",
+      "purl": "pkg:pypi/lib4sbom@0.11.2",
       "properties": [
-        {
-          "name": "release_date",
-          "value": "2026-04-17T12:06:29Z"
-        },
         {
           "name": "language",
           "value": "Python"
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "23-semantic-version",
+      "bom-ref": "22-semantic-version",
       "name": "semantic-version",
       "version": "2.10.0",
       "supplier": {
@@ -1569,17 +1452,12 @@
       },
       "cpe": "cpe:2.3:a:raphael_barrois:semantic-version:2.10.0:*:*:*:*:*:*:*",
       "description": "A library implementing the 'SemVer' scheme.",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "de78a3b8e0feda74cabc54aab2da702113e33ac9d9eb9d2389bcf1f58b7d9177"
-        }
-      ],
       "licenses": [
         {
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -1599,16 +1477,12 @@
       "purl": "pkg:pypi/semantic-version@2.10.0",
       "properties": [
         {
-          "name": "release_date",
-          "value": "2022-05-26T13:35:21Z"
-        },
-        {
           "name": "language",
           "value": "Python"
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         },
         {
           "name": "License Comments",
@@ -1618,7 +1492,7 @@
     },
     {
       "type": "library",
-      "bom-ref": "24-defusedxml",
+      "bom-ref": "23-defusedxml",
       "name": "defusedxml",
       "version": "0.7.1",
       "supplier": {
@@ -1631,17 +1505,12 @@
       },
       "cpe": "cpe:2.3:a:christian_heimes:defusedxml:0.7.1:*:*:*:*:*:*:*",
       "description": "XML bomb protection for Python stdlib modules",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "a352e7e428770286cc899e2542b6cdaedb2b4953ff269a210103ec58f6198a61"
-        }
-      ],
       "licenses": [
         {
           "license": {
             "id": "PSF-2.0",
             "url": "https://opensource.org/licenses/Python-2.0",
+            "name": "Python Software Foundation License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -1661,16 +1530,12 @@
       "purl": "pkg:pypi/defusedxml@0.7.1",
       "properties": [
         {
-          "name": "release_date",
-          "value": "2021-03-08T10:59:24Z"
-        },
-        {
           "name": "language",
           "value": "Python"
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         },
         {
           "name": "License Comments",
@@ -1680,9 +1545,9 @@
     },
     {
       "type": "library",
-      "bom-ref": "25-fastjsonschema",
+      "bom-ref": "24-fastjsonschema",
       "name": "fastjsonschema",
-      "version": "2.22.2",
+      "version": "2.22.3",
       "supplier": {
         "name": "Michal Horejsek",
         "contact": [
@@ -1691,19 +1556,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:michal_horejsek:fastjsonschema:2.22.2:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:michal_horejsek:fastjsonschema:2.22.3:*:*:*:*:*:*:*",
       "description": "Fastest Python implementation of JSON schema",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "0fb3915616adac85ccfdd737d26be1089845d2019819505b42d39888458f74d4"
-        }
-      ],
       "licenses": [
         {
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -1715,30 +1575,26 @@
           "comment": "Home page for project"
         },
         {
-          "url": "https://pypi.org/project/fastjsonschema/2.22.2/#files",
+          "url": "https://pypi.org/project/fastjsonschema/2.22.3/#files",
           "type": "distribution",
           "comment": "Download location for component"
         }
       ],
-      "purl": "pkg:pypi/fastjsonschema@2.22.2",
+      "purl": "pkg:pypi/fastjsonschema@2.22.3",
       "properties": [
-        {
-          "name": "release_date",
-          "value": "2026-08-15T19:47:04Z"
-        },
         {
           "name": "language",
           "value": "Python"
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "26-jsonschema",
+      "bom-ref": "25-jsonschema",
       "name": "jsonschema",
       "version": "4.26.0",
       "supplier": {
@@ -1753,8 +1609,8 @@
       "description": "An implementation of JSON Schema validation for Python",
       "hashes": [
         {
-          "alg": "SHA-256",
-          "content": "d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce"
+          "alg": "SHA-1",
+          "content": "a7277432b0f7bcd0551f6e589d30457017125df4"
         }
       ],
       "licenses": [
@@ -1762,6 +1618,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -1814,13 +1671,13 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "27-jsonschema-specifications",
+      "bom-ref": "26-jsonschema-specifications",
       "name": "jsonschema-specifications",
       "version": "2025.9.1",
       "supplier": {
@@ -1835,8 +1692,8 @@
       "description": "The JSON Schema meta-schemas and vocabularies, exposed as a Registry",
       "hashes": [
         {
-          "alg": "SHA-256",
-          "content": "98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe"
+          "alg": "SHA-1",
+          "content": "3b846010c34ce254d8ced23023451d1d64de37f5"
         }
       ],
       "licenses": [
@@ -1844,6 +1701,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -1892,13 +1750,13 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "28-referencing",
+      "bom-ref": "27-referencing",
       "name": "referencing",
       "version": "0.37.0",
       "supplier": {
@@ -1911,17 +1769,12 @@
       },
       "cpe": "cpe:2.3:a:julian_berman:referencing:0.37.0:*:*:*:*:*:*:*",
       "description": "JSON Referencing + Python",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231"
-        }
-      ],
       "licenses": [
         {
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -1965,22 +1818,18 @@
       "purl": "pkg:pypi/referencing@0.37.0",
       "properties": [
         {
-          "name": "release_date",
-          "value": "2025-10-13T15:30:47Z"
-        },
-        {
           "name": "language",
           "value": "Python"
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "29-rpds-py",
+      "bom-ref": "28-rpds-py",
       "name": "rpds-py",
       "version": "2026.9.1",
       "supplier": {
@@ -1995,8 +1844,8 @@
       "description": "Python bindings to Rust's persistent data structures (rpds)",
       "hashes": [
         {
-          "alg": "SHA-256",
-          "content": "2711d29b653b3bce48a63d18b9c6b53274669e6d6c4094dddeb4d9a0e45128b2"
+          "alg": "SHA-1",
+          "content": "fc7a1853152f23ee056c07fc97bb2a63557553ed"
         }
       ],
       "licenses": [
@@ -2004,6 +1853,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -2048,7 +1898,7 @@
       "properties": [
         {
           "name": "release_date",
-          "value": "2026-10-04T16:28:55Z"
+          "value": "2026-12-24T20:36:20Z"
         },
         {
           "name": "language",
@@ -2056,13 +1906,13 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "30-xmlschema",
+      "bom-ref": "29-xmlschema",
       "name": "xmlschema",
       "version": "4.3.2",
       "supplier": {
@@ -2075,17 +1925,12 @@
       },
       "cpe": "cpe:2.3:a:davide_brunato:xmlschema:4.3.2:*:*:*:*:*:*:*",
       "description": "An XML Schema validator and decoder",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "cf5c970a30f6ebcb3da35260e694704cc0b6794d8ace46125bb2a95e38ed9307"
-        }
-      ],
       "licenses": [
         {
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -2105,22 +1950,18 @@
       "purl": "pkg:pypi/xmlschema@4.3.2",
       "properties": [
         {
-          "name": "release_date",
-          "value": "2026-06-30T06:11:47Z"
-        },
-        {
           "name": "language",
           "value": "Python"
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "31-elementpath",
+      "bom-ref": "30-elementpath",
       "name": "elementpath",
       "version": "5.1.4",
       "supplier": {
@@ -2133,17 +1974,12 @@
       },
       "cpe": "cpe:2.3:a:davide_brunato:elementpath:5.1.4:*:*:*:*:*:*:*",
       "description": "XPath 1.0/2.0/3.0/3.1 parsers and selectors for ElementTree and lxml",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "5ec8d7bb44b16c98414a6a95e20cb150f3cbfc3cac65edc14773288c7a937376"
-        }
-      ],
       "licenses": [
         {
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -2163,40 +1999,31 @@
       "purl": "pkg:pypi/elementpath@5.1.4",
       "properties": [
         {
-          "name": "release_date",
-          "value": "2026-08-08T20:29:20Z"
-        },
-        {
           "name": "language",
           "value": "Python"
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "32-packageurl-python",
+      "bom-ref": "31-packageurl-python",
       "name": "packageurl-python",
       "version": "0.17.6",
       "supplier": {
-        "name": "the purl authors"
+        "name": "the purl"
       },
       "cpe": "cpe:2.3:a:the_purl_authors:packageurl-python:0.17.6:*:*:*:*:*:*:*",
       "description": "A purl aka. Package URL parser and builder",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "31a85c2717bc41dd818f3c62908685ff9eebcb68588213745b14a6ee9e7df7c9"
-        }
-      ],
       "licenses": [
         {
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -2216,8 +2043,75 @@
       "purl": "pkg:pypi/packageurl-python@0.17.6",
       "properties": [
         {
+          "name": "language",
+          "value": "Python"
+        },
+        {
+          "name": "python_version",
+          "value": "3.11.18"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "32-cryptography",
+      "name": "cryptography",
+      "version": "51.0.1",
+      "supplier": {
+        "name": "The Python Cryptographic Authority and individual contributors",
+        "contact": [
+          {
+            "email": "cryptography-dev@python.org"
+          }
+        ]
+      },
+      "cpe": "cpe:2.3:a:the_python_cryptographic_authority_and_individual_contributors:cryptography:51.0.1:*:*:*:*:*:*:*",
+      "description": "cryptography is a package which provides cryptographic recipes and primitives to Python developers.",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bd30acaa76c9f3a0037cb2a9250558bf207b98b9fc97dc1322654986f8a789c2"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR BSD-3-Clause",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "url": "https://github.com/pyca/cryptography",
+          "type": "website",
+          "comment": "Home page for project"
+        },
+        {
+          "url": "https://pypi.org/project/cryptography/51.0.1/#files",
+          "type": "distribution",
+          "comment": "Download location for component"
+        },
+        {
+          "url": "https://cryptography.io/en/latest/changelog/",
+          "type": "log"
+        },
+        {
+          "url": "https://cryptography.io/",
+          "type": "documentation"
+        },
+        {
+          "url": "https://github.com/pyca/cryptography/issues",
+          "type": "issue-tracker"
+        },
+        {
+          "url": "https://github.com/pyca/cryptography/",
+          "type": "vcs"
+        }
+      ],
+      "purl": "pkg:pypi/cryptography@51.0.1",
+      "properties": [
+        {
           "name": "release_date",
-          "value": "2025-11-24T15:20:16Z"
+          "value": "2026-12-04T04:08:48Z"
         },
         {
           "name": "language",
@@ -2225,15 +2119,147 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "33-tantivy",
+      "bom-ref": "33-cffi",
+      "name": "cffi",
+      "version": "2.1.1",
+      "supplier": {
+        "name": "Armin Maciej"
+      },
+      "cpe": "cpe:2.3:a:armin_maciej_fijalkowski:cffi:2.1.1:*:*:*:*:*:*:*",
+      "description": "Foreign Function Interface for Python calling C code.",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "baed1e86cc735622097354b9d1281406caf42ff42a886d29faa8e8d1630333be"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT-0",
+            "url": "https://github.com/aws/mit-0",
+            "name": "MIT No Attribution",
+            "acknowledgement": "concluded"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "url": "https://pypi.org/project/cffi/2.1.1/#files",
+          "type": "distribution",
+          "comment": "Download location for component"
+        },
+        {
+          "url": "https://cffi.readthedocs.io/",
+          "type": "documentation"
+        },
+        {
+          "url": "https://cffi.readthedocs.io/en/latest/whatsnew.html",
+          "type": "log"
+        },
+        {
+          "url": "https://github.com/python-cffi/cffi/releases",
+          "type": "other"
+        },
+        {
+          "url": "https://groups.google.com/forum/#!forum/python-cffi",
+          "type": "other"
+        },
+        {
+          "url": "https://github.com/python-cffi/cffi",
+          "type": "vcs"
+        },
+        {
+          "url": "https://github.com/python-cffi/cffi/issues",
+          "type": "issue-tracker"
+        }
+      ],
+      "purl": "pkg:pypi/cffi@2.1.1",
+      "properties": [
+        {
+          "name": "release_date",
+          "value": "2026-08-03T21:19:15Z"
+        },
+        {
+          "name": "language",
+          "value": "Python"
+        },
+        {
+          "name": "python_version",
+          "value": "3.11.18"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "34-pycparser",
+      "name": "pycparser",
+      "version": "3.12",
+      "supplier": {
+        "name": "Eli Bendersky",
+        "contact": [
+          {
+            "email": "eliben@gmail.com"
+          }
+        ]
+      },
+      "cpe": "cpe:2.3:a:eli_bendersky:pycparser:3.12:*:*:*:*:*:*:*",
+      "description": "C parser in Python",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause",
+            "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+            "acknowledgement": "concluded"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "url": "https://github.com/eliben/pycparser",
+          "type": "website",
+          "comment": "Home page for project"
+        },
+        {
+          "url": "https://pypi.org/project/pycparser/3.12/#files",
+          "type": "distribution",
+          "comment": "Download location for component"
+        }
+      ],
+      "purl": "pkg:pypi/pycparser@3.12",
+      "properties": [
+        {
+          "name": "release_date",
+          "value": "2026-10-22T13:40:02Z"
+        },
+        {
+          "name": "language",
+          "value": "Python"
+        },
+        {
+          "name": "python_version",
+          "value": "3.11.18"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "35-tantivy",
       "name": "tantivy",
-      "version": "0.26.2",
+      "version": "0.27.0",
       "supplier": {
         "name": "Damir Jelic Caleb Hattingh Cam Parry",
         "contact": [
@@ -2242,13 +2268,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:damir_jelic_caleb_hattingh_cam_parry:tantivy:0.26.2:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:damir_jelic_caleb_hattingh_cam_parry:tantivy:0.27.0:*:*:*:*:*:*:*",
       "description": "Official Python bindings for the Tantivy search engine",
       "licenses": [
         {
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -2260,7 +2287,7 @@
           "comment": "Home page for project"
         },
         {
-          "url": "https://pypi.org/project/tantivy/0.26.2/#files",
+          "url": "https://pypi.org/project/tantivy/0.27.0/#files",
           "type": "distribution",
           "comment": "Download location for component"
         },
@@ -2281,25 +2308,21 @@
           "type": "vcs"
         }
       ],
-      "purl": "pkg:pypi/tantivy@0.26.2",
+      "purl": "pkg:pypi/tantivy@0.27.0",
       "properties": [
-        {
-          "name": "release_date",
-          "value": "2025-11-24T15:20:16Z"
-        },
         {
           "name": "language",
           "value": "Python"
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "34-textual",
+      "bom-ref": "36-textual",
       "name": "textual",
       "version": "8.2.8",
       "supplier": {
@@ -2312,17 +2335,12 @@
       },
       "cpe": "cpe:2.3:a:will_mcgugan:textual:8.2.8:*:*:*:*:*:*:*",
       "description": "Modern Text User Interface framework",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "267375fd402dc8d981457212efa71f0e3365fd17bba144ba9bb3ed7563cb374a"
-        }
-      ],
       "licenses": [
         {
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -2354,24 +2372,20 @@
       "purl": "pkg:pypi/textual@8.2.8",
       "properties": [
         {
-          "name": "release_date",
-          "value": "2026-06-30T06:51:26Z"
-        },
-        {
           "name": "language",
           "value": "Python"
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "35-markdown-it-py",
+      "bom-ref": "37-markdown-it-py",
       "name": "markdown-it-py",
-      "version": "4.2.0",
+      "version": "4.4.0",
       "supplier": {
         "name": "Chris Sewell",
         "contact": [
@@ -2380,19 +2394,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:chris_sewell:markdown-it-py:4.2.0:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:chris_sewell:markdown-it-py:4.4.0:*:*:*:*:*:*:*",
       "description": "Python port of markdown-it. Markdown parsing, done right!",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "9f7ebbcd14fe59494226453aed97c1070d83f8d24b6fc3a3bcf9a38092641c4a"
-        }
-      ],
       "licenses": [
         {
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -2404,7 +2413,7 @@
           "comment": "Home page for project"
         },
         {
-          "url": "https://pypi.org/project/markdown-it-py/4.2.0/#files",
+          "url": "https://pypi.org/project/markdown-it-py/4.4.0/#files",
           "type": "distribution",
           "comment": "Download location for component"
         },
@@ -2413,11 +2422,11 @@
           "type": "documentation"
         }
       ],
-      "purl": "pkg:pypi/markdown-it-py@4.2.0",
+      "purl": "pkg:pypi/markdown-it-py@4.4.0",
       "properties": [
         {
           "name": "release_date",
-          "value": "2026-05-07T12:08:27Z"
+          "value": "2026-12-16T14:30:17Z"
         },
         {
           "name": "language",
@@ -2425,7 +2434,7 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         },
         {
           "name": "License Comments",
@@ -2435,7 +2444,7 @@
     },
     {
       "type": "library",
-      "bom-ref": "36-mdurl",
+      "bom-ref": "38-mdurl",
       "name": "mdurl",
       "version": "0.1.2",
       "supplier": {
@@ -2450,8 +2459,8 @@
       "description": "Markdown URL utilities",
       "hashes": [
         {
-          "alg": "SHA-256",
-          "content": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8"
+          "alg": "SHA-1",
+          "content": "596bf1c8752de45fa576a52c315d6d8cc5bb1a4e"
         }
       ],
       "licenses": [
@@ -2459,6 +2468,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -2487,7 +2497,7 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         },
         {
           "name": "License Comments",
@@ -2497,9 +2507,9 @@
     },
     {
       "type": "library",
-      "bom-ref": "37-mdit-py-plugins",
+      "bom-ref": "39-mdit-py-plugins",
       "name": "mdit-py-plugins",
-      "version": "0.6.1",
+      "version": "0.8.0",
       "supplier": {
         "name": "Chris Sewell",
         "contact": [
@@ -2508,19 +2518,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:chris_sewell:mdit-py-plugins:0.6.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:chris_sewell:mdit-py-plugins:0.8.0:*:*:*:*:*:*:*",
       "description": "Collection of plugins for markdown-it-py",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "214c82fb2ac524472ab6a5bcab1de80f73b50443e187f401bfd77efbc7c6481d"
-        }
-      ],
       "licenses": [
         {
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -2532,7 +2537,7 @@
           "comment": "Home page for project"
         },
         {
-          "url": "https://pypi.org/project/mdit-py-plugins/0.6.1/#files",
+          "url": "https://pypi.org/project/mdit-py-plugins/0.8.0/#files",
           "type": "distribution",
           "comment": "Download location for component"
         },
@@ -2541,19 +2546,15 @@
           "type": "documentation"
         }
       ],
-      "purl": "pkg:pypi/mdit-py-plugins@0.6.1",
+      "purl": "pkg:pypi/mdit-py-plugins@0.8.0",
       "properties": [
-        {
-          "name": "release_date",
-          "value": "2026-05-13T09:03:37Z"
-        },
         {
           "name": "language",
           "value": "Python"
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         },
         {
           "name": "License Comments",
@@ -2563,14 +2564,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "38-platformdirs",
+      "bom-ref": "40-platformdirs",
       "name": "platformdirs",
-      "version": "4.13.4",
+      "version": "4.16.0",
       "description": "A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`.",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "502ce08e9d36cf90579ee44e1e764838842fa658e4975ef47344fd053011d2c8"
+          "content": "b1e850499b77dd0c1d949a34c72f54efa964c59e66eb94bcc9ea05ceeb33dc18"
         }
       ],
       "licenses": [
@@ -2578,6 +2579,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -2589,7 +2591,7 @@
           "comment": "Home page for project"
         },
         {
-          "url": "https://pypi.org/project/platformdirs/4.13.4/#files",
+          "url": "https://pypi.org/project/platformdirs/4.16.0/#files",
           "type": "distribution",
           "comment": "Download location for component"
         },
@@ -2610,11 +2612,11 @@
           "type": "issue-tracker"
         }
       ],
-      "purl": "pkg:pypi/platformdirs@4.13.4",
+      "purl": "pkg:pypi/platformdirs@4.16.0",
       "properties": [
         {
           "name": "release_date",
-          "value": "2026-10-17T19:31:52Z"
+          "value": "2026-12-18T00:04:29Z"
         },
         {
           "name": "language",
@@ -2622,15 +2624,15 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "39-pygments",
+      "bom-ref": "41-pygments",
       "name": "pygments",
-      "version": "2.21.0",
+      "version": "2.21.1",
       "supplier": {
         "name": "Georg Brandl",
         "contact": [
@@ -2639,12 +2641,12 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:georg_brandl:pygments:2.21.0:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:georg_brandl:pygments:2.21.1:*:*:*:*:*:*:*",
       "description": "Pygments is a syntax highlighting package written in Python.",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"
+          "content": "25abec17e464ad42ce80606a0f2f9d9097c59868e168ec41f28620c1d74f15e6"
         }
       ],
       "licenses": [
@@ -2652,6 +2654,7 @@
           "license": {
             "id": "BSD-2-Clause",
             "url": "https://opensource.org/licenses/BSD-2-Clause",
+            "name": "BSD 2-Clause \"Simplified\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -2663,7 +2666,7 @@
           "comment": "Home page for project"
         },
         {
-          "url": "https://pypi.org/project/pygments/2.21.0/#files",
+          "url": "https://pypi.org/project/pygments/2.21.1/#files",
           "type": "distribution",
           "comment": "Download location for component"
         },
@@ -2684,11 +2687,11 @@
           "type": "log"
         }
       ],
-      "purl": "pkg:pypi/pygments@2.21.0",
+      "purl": "pkg:pypi/pygments@2.21.1",
       "properties": [
         {
           "name": "release_date",
-          "value": "2026-08-17T08:02:44Z"
+          "value": "2026-12-22T15:21:59Z"
         },
         {
           "name": "language",
@@ -2696,13 +2699,13 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "40-rich",
+      "bom-ref": "42-rich",
       "name": "rich",
       "version": "15.0.0",
       "supplier": {
@@ -2717,8 +2720,8 @@
       "description": "Render rich text, tables, progress bars, syntax highlighting, markdown and more to the terminal",
       "hashes": [
         {
-          "alg": "SHA-256",
-          "content": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb"
+          "alg": "SHA-1",
+          "content": "6ac483cbea39cab124dfd3483bba70ffafb71050"
         }
       ],
       "licenses": [
@@ -2726,6 +2729,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -2758,7 +2762,7 @@
         },
         {
           "name": "python_version",
-          "value": "3.11.17"
+          "value": "3.11.18"
         }
       ]
     }
@@ -2776,62 +2780,62 @@
         "2-pyelftools",
         "3-typecode-libmagic-system-provided",
         "4-typecode",
-        "22-lib4sbom",
-        "33-tantivy",
-        "34-textual"
+        "21-lib4sbom",
+        "35-tantivy",
+        "36-textual"
       ]
     },
     {
       "ref": "4-typecode",
       "dependsOn": [
         "5-attrs",
-        "6-binaryornot",
-        "7-commoncode",
+        "6-commoncode",
+        "19-pluggy",
         "20-plugincode"
       ]
     },
     {
-      "ref": "7-commoncode",
+      "ref": "6-commoncode",
       "dependsOn": [
         "5-attrs",
-        "8-beautifulsoup4",
-        "11-click",
-        "12-requests",
-        "17-saneyaml",
-        "19-text-unidecode"
+        "7-beautifulsoup4",
+        "10-click",
+        "11-requests",
+        "16-saneyaml",
+        "18-text-unidecode"
       ]
     },
     {
-      "ref": "8-beautifulsoup4",
+      "ref": "7-beautifulsoup4",
       "dependsOn": [
-        "9-soupsieve",
-        "10-typing-extensions"
+        "8-soupsieve",
+        "9-typing-extensions"
       ]
     },
     {
-      "ref": "12-requests",
+      "ref": "11-requests",
       "dependsOn": [
-        "13-charset-normalizer",
-        "14-idna",
-        "15-urllib3",
-        "16-certifi"
+        "12-charset-normalizer",
+        "13-idna",
+        "14-urllib3",
+        "15-certifi"
       ]
     },
     {
-      "ref": "13-charset-normalizer",
+      "ref": "12-charset-normalizer",
       "dependsOn": [
         "1-cd.cpython-311-x86_64-linux-gnu.so",
         "2-md.cpython-311-x86_64-linux-gnu.so"
       ]
     },
     {
-      "ref": "17-saneyaml",
+      "ref": "16-saneyaml",
       "dependsOn": [
-        "18-pyyaml"
+        "17-pyyaml"
       ]
     },
     {
-      "ref": "18-pyyaml",
+      "ref": "17-pyyaml",
       "dependsOn": [
         "3-_yaml.cpython-311-x86_64-linux-gnu.so"
       ]
@@ -2839,92 +2843,108 @@
     {
       "ref": "20-plugincode",
       "dependsOn": [
-        "11-click",
-        "7-commoncode",
-        "21-pluggy"
+        "10-click",
+        "6-commoncode",
+        "19-pluggy"
       ]
     },
     {
-      "ref": "22-lib4sbom",
+      "ref": "21-lib4sbom",
       "dependsOn": [
-        "18-pyyaml",
-        "23-semantic-version",
-        "24-defusedxml",
-        "25-fastjsonschema",
-        "26-jsonschema",
-        "30-xmlschema",
-        "32-packageurl-python"
+        "17-pyyaml",
+        "22-semantic-version",
+        "23-defusedxml",
+        "24-fastjsonschema",
+        "25-jsonschema",
+        "29-xmlschema",
+        "31-packageurl-python",
+        "32-cryptography"
       ]
     },
     {
-      "ref": "26-jsonschema",
-      "dependsOn": [
-        "5-attrs",
-        "27-jsonschema-specifications",
-        "28-referencing",
-        "29-rpds-py"
-      ]
-    },
-    {
-      "ref": "27-jsonschema-specifications",
-      "dependsOn": [
-        "28-referencing"
-      ]
-    },
-    {
-      "ref": "28-referencing",
+      "ref": "25-jsonschema",
       "dependsOn": [
         "5-attrs",
-        "29-rpds-py",
-        "10-typing-extensions"
+        "26-jsonschema-specifications",
+        "27-referencing",
+        "28-rpds-py"
       ]
     },
     {
-      "ref": "29-rpds-py",
+      "ref": "26-jsonschema-specifications",
+      "dependsOn": [
+        "27-referencing"
+      ]
+    },
+    {
+      "ref": "27-referencing",
+      "dependsOn": [
+        "5-attrs",
+        "28-rpds-py",
+        "9-typing-extensions"
+      ]
+    },
+    {
+      "ref": "28-rpds-py",
       "dependsOn": [
         "4-rpds.cpython-311-x86_64-linux-gnu.so"
       ]
     },
     {
-      "ref": "30-xmlschema",
+      "ref": "29-xmlschema",
       "dependsOn": [
-        "31-elementpath"
+        "30-elementpath"
       ]
     },
     {
-      "ref": "33-tantivy",
+      "ref": "32-cryptography",
       "dependsOn": [
-        "5-tantivy.cpython-311-x86_64-linux-gnu.so"
+        "5-_rust.abi3.so",
+        "33-cffi",
+        "9-typing-extensions"
       ]
     },
     {
-      "ref": "34-textual",
+      "ref": "33-cffi",
       "dependsOn": [
-        "35-markdown-it-py",
-        "37-mdit-py-plugins",
-        "38-platformdirs",
-        "39-pygments",
-        "40-rich",
-        "10-typing-extensions"
+        "6-_cffi_backend.cpython-311-x86_64-linux-gnu.so",
+        "34-pycparser"
       ]
     },
     {
-      "ref": "35-markdown-it-py",
+      "ref": "35-tantivy",
       "dependsOn": [
-        "36-mdurl"
+        "7-tantivy.abi3.so"
       ]
     },
     {
-      "ref": "37-mdit-py-plugins",
+      "ref": "36-textual",
       "dependsOn": [
-        "35-markdown-it-py"
+        "37-markdown-it-py",
+        "39-mdit-py-plugins",
+        "40-platformdirs",
+        "41-pygments",
+        "42-rich",
+        "9-typing-extensions"
       ]
     },
     {
-      "ref": "40-rich",
+      "ref": "37-markdown-it-py",
       "dependsOn": [
-        "35-markdown-it-py",
-        "39-pygments"
+        "38-mdurl"
+      ]
+    },
+    {
+      "ref": "39-mdit-py-plugins",
+      "dependsOn": [
+        "37-markdown-it-py"
+      ]
+    },
+    {
+      "ref": "42-rich",
+      "dependsOn": [
+        "37-markdown-it-py",
+        "41-pygments"
       ]
     }
   ]
